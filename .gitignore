@@ -2,3 +2,9 @@
 .env
 __pycache__/
 *.pyc
+# Local data and databases
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
